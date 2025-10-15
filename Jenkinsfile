@@ -6,10 +6,10 @@ pipeline {
     }
     stages {
         stage('Checkout') {
-            steps {
-                git 'https://github.com/ruchakundle/e-waste-cicd.git'
-            }
-        }
+    steps {
+        git branch: 'main', url: 'https://github.com/ruchakundle/e-waste-cicd.git'
+    }
+}
         stage('Build Docker Image') {
             steps {
                 script {
